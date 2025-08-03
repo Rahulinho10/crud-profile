@@ -1,0 +1,6 @@
+uploads/
+*.log
+*.sql
+*.env
+config.php
+db.php
